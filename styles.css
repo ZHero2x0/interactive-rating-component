@@ -26,9 +26,9 @@ body {
 
 main {
     background-color: var(--accent-color);
-    width: 25%;
     border-radius: 25px;
     margin: auto;
+    max-width: 80%;
 }
 
 #rating-card[hidden]{
@@ -36,7 +36,8 @@ main {
 }
 
 #rating-card {
-    width: 100%;
+    max-width: 100%;
+    width: 400px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -113,6 +114,8 @@ button:hover {
 }
 
 #thank-you {
+    width: 400px;
+    max-width: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
