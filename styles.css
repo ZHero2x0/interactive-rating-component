@@ -31,11 +31,11 @@ main {
     max-width: 80%;
 }
 
-#rating-card[hidden]{
+.rating-card[hidden]{
     display: none;
 }
 
-#rating-card {
+.rating-card {
     max-width: 100%;
     width: 25rem;
     display: flex;
@@ -109,11 +109,11 @@ button:hover {
     background-color: white;
 }
 
-#thank-you[hidden]{
+.thank-you[hidden]{
     display: none;
 }
 
-#thank-you {
+.thank-you {
     width: 25rem;
     max-width: 100%;
     display: flex;
@@ -121,23 +121,23 @@ button:hover {
     align-items: center;
     justify-content: center;
     padding: 1.5625rem;
-    padding-top: 2.5rem;
+    padding-block-start: 2.5rem;
     margin-block-end: 1.25rem;
     gap: 0.9375rem;
 }
 
-#thank-you p {
+.thank-you p {
     text-align: center;
 }
 
-#selected {
+.selected {
     background-color: #313a47;
     padding: 0.3125rem 1.25rem;
     border-radius: 0.9375rem;
     margin: 0.625rem 0 1.5625rem 0;
 }
 
-#selected p {
+.selected p {
     color: var(--primary-color);
 }
 
